@@ -1,0 +1,2 @@
+customer_id,first_name,last_name,email,phone,dob,ssn_last4,address,kyc_status,risk_tier,accounts,cards,authorized_users
+cust_001,Sarah,Chen,sarah.chen@example.com,+15555550101,1985-07-12,4421,"{'address1': '120 Oak Street', 'address2': 'Apt 3B', 'city': 'Portland', 'province': 'OR', 'zip': '97201', 'country': 'USA'}",verified,low,"['acct_001', 'acct_002']","['card_001']","[{'first_name': 'David', 'last_name': 'Chen', 'dob': '1983-03-30', 'authorized_id': 'auth_001'}]"

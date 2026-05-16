@@ -1,0 +1,2 @@
+dispute_id,txn_id,customer_id,reason,status,opened_date,resolution
+dsp_000001,txn_999999,cust_999,Sample dispute (seed row only),resolved,2026-01-15,denied

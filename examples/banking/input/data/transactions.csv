@@ -1,0 +1,2 @@
+txn_id,account_id,amount,merchant,txn_type,status,date,location,dispute_id
+txn_000001,acct_001,-42.87,Blue Star Coffee,debit,posted,2026-05-10,Portland OR,

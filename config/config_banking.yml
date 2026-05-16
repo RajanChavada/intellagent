@@ -1,0 +1,12 @@
+environment:
+    prompt_path: './examples/banking/input/wiki.md'
+    tools_file: './examples/banking/input/tools/agent_tools.py'
+    database_folder: './examples/banking/input/data'
+    database_validators: './examples/banking/input/validators/data_validators.py'
+
+dataset:
+    num_samples: 10
+    cost_limit: 3 #In dollars
+
+dialog_manager:
+    cost_limit: 3 #In dollars

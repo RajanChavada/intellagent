@@ -1,0 +1,2 @@
+card_id,customer_id,account_id,last_four,card_type,status,expiry,issued_date
+card_001,cust_001,acct_001,7831,debit,active,2028-09,2024-09-04
